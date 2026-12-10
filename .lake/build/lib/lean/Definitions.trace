@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["6852618a34045392.olean"],
+  "i": "59fdce5addd66319.ilean",
+  "c": "8b9dbbf5678ab20d.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean c:\\Users\\member\\.elan\\toolchains\\leanprover--lean4---v4.27.0\\bin\\lean.exe C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\Definitions.lean -o C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean\\Definitions.olean -i C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean\\Definitions.ilean -c C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\ir\\Definitions.c --setup C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\ir\\Definitions.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Definitions:deps",
+   [["deps",
+     [["babels_topology/Definitions:extraDep",
+       [["@babels_topology:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mathlib.Topology.Separation.Regular transitive imports (legacy)",
+         "beb363fb4c1152e0"],
+        ["Mathlib.Topology.Separation.Regular:importAllArts",
+         "b69038281100d173"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit db93fe1608548721853390a10cd40580fe7d22ae",
+   "9a2be90fd35343e5"],
+  ["C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\Definitions.lean",
+   "88508ca562860011"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "9ecc22fd78e0369b"}
