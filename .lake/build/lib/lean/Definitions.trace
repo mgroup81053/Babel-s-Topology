@@ -1,12 +1,12 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["6852618a34045392.olean"],
-  "i": "59fdce5addd66319.ilean",
-  "c": "8b9dbbf5678ab20d.c"},
+ {"o": ["9fef92870550f263.olean"],
+  "i": "9e53d15db175082d.ilean",
+  "c": "d1b753baf325ca4e.c"},
  "log":
  [{"message":
-   ".> LEAN_PATH=C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean c:\\Users\\member\\.elan\\toolchains\\leanprover--lean4---v4.27.0\\bin\\lean.exe C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\Definitions.lean -o C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean\\Definitions.olean -i C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\lib\\lean\\Definitions.ilean -c C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\ir\\Definitions.c --setup C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\.lake\\build\\ir\\Definitions.setup.json --json",
+   ".> LEAN_PATH=C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\build\\lib\\lean c:\\Users\\hogri\\.elan\\toolchains\\leanprover--lean4---v4.27.0\\bin\\lean.exe C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\Definitions.lean -o C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\build\\lib\\lean\\Definitions.olean -i C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\build\\lib\\lean\\Definitions.ilean -c C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\build\\ir\\Definitions.c --setup C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\.lake\\build\\ir\\Definitions.setup.json --json",
    "level": "trace"}],
  "inputs":
  [["Definitions:deps",
@@ -17,7 +17,18 @@
        [["Mathlib.Topology.Separation.Regular transitive imports (legacy)",
          "beb363fb4c1152e0"],
         ["Mathlib.Topology.Separation.Regular:importAllArts",
-         "b69038281100d173"]]]]],
+         "b69038281100d173"],
+        ["Mathlib.Topology.UnitInterval transitive imports (legacy)",
+         "bd65c4fe52adde06"],
+        ["Mathlib.Topology.UnitInterval:importAllArts", "6b05087612da0309"],
+        ["Mathlib.Topology.Separation.CompletelyRegular transitive imports (legacy)",
+         "240054f2afd11ddd"],
+        ["Mathlib.Topology.Separation.CompletelyRegular:importAllArts",
+         "83c8dc473647b50a"],
+        ["Mathlib.Topology.Separation.GDelta transitive imports (legacy)",
+         "da14114260d51a29"],
+        ["Mathlib.Topology.Separation.GDelta:importAllArts",
+         "e5713f344d672de1"]]]]],
     ["libs",
      [["import dynlibs", "00000000000006bb"],
       ["package external libraries", "00000000000006bb"],
@@ -25,8 +36,8 @@
       ["module plugins", "00000000000006bb"]]]]],
   ["Lean 4.27.0, commit db93fe1608548721853390a10cd40580fe7d22ae",
    "9a2be90fd35343e5"],
-  ["C:\\Users\\member\\Documents\\Documents\\Mine\\Math\\Babel's Topology\\Definitions.lean",
-   "88508ca562860011"],
+  ["C:\\Users\\hogri\\OneDrive\\Documents\\Documents\\Math\\Babel-s-Topology\\Definitions.lean",
+   "60a26e70746e8211"],
   ["options", "00000000000006bb"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "9ecc22fd78e0369b"}
+ "depHash": "c789a71d3c353611"}
